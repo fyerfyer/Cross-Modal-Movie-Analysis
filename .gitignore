@@ -1,0 +1,7 @@
+.roomodes
+self-docs/
+memory-bank/
+.roo/
+__pycache__/
+generate_mcp_yaml.py
+install_rooflow.sh

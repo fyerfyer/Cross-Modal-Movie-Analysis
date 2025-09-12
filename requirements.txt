@@ -1,0 +1,53 @@
+# Cross-Modal Movie Analysis Project - Phase 1: Data Integration & Network Construction
+# Core data manipulation and analysis
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Dataset downloading
+kagglehub>=0.2.0
+
+# Graph analysis and network construction
+networkx>=3.1.0
+igraph>=0.10.0
+
+# NLP and text analysis
+transformers>=4.30.0
+tokenizers>=0.13.0
+datasets>=2.14.0
+nltk>=3.8.0
+textblob>=0.17.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+lightgbm>=4.0.0
+
+# Deep learning (torch already installed)
+# torch==2.5.1, torchvision==0.20.1 (pre-installed)
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+wordcloud>=1.9.0
+
+# Jupyter notebook enhancements
+ipywidgets>=8.0.0
+tqdm>=4.65.0
+
+# Data processing utilities
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Time series analysis (for temporal movie trends)
+statsmodels>=0.14.0
+
+# Additional utilities for movie analysis
+fuzzywuzzy>=0.18.0
+python-levenshtein>=0.21.0
+
+# Memory optimization
+psutil>=5.9.0
+
+# Note: numpy==2.1.2, torch==2.5.1, torchvision==0.20.1 already installed
